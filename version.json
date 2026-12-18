@@ -1,8 +1,8 @@
 {
-  "versionCode": 10007,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/funnychannel1888-cpu/mehar-jarvis-releases/releases/download/v1.0.7/MeharJarvis-1.0.7.apk",
-  "sha256": "28529204d4ba7d99fe4617211692e4a2f3c8da8d703f94149fb2b431f1ceac52",
-  "changelog": "Mehar Jarvis AI v1.0.7 release",
+  "versionCode": 10009,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/funnychannel1888-cpu/mehar-jarvis-releases/releases/download/v1.0.9/MeharJarvis-1.0.9.apk",
+  "sha256": "e91123e0b90a1076633d3915c2656fb956f1e0fc9526b80879f80788fd4cf269",
+  "changelog": "Mehar Jarvis AI v1.0.9 release",
   "minSdk": 26
 }
